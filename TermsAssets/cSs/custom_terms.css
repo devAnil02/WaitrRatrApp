@@ -1,0 +1,74 @@
+.background_hder_Terms {
+  background: #2BC2E9 none repeat scroll 0 0;
+ padding: 10px 0;
+}
+
+.navbar-brand {
+  float: none !important;
+}
+
+
+.TeRms_Footer{
+  background: #2f2f2f none repeat scroll 0 0;
+  padding-top: 15px;
+}
+
+.CoPyright{
+  font-size: 13px;
+  font-weight: 300;
+  color: #ffffff;
+}
+.terms_logo{padding:20px 0 !important;  height: 65px !important;}
+
+.teRms_n_Cond{font-family: 'Roboto', sans-serif; color: #282828;}
+.teRms_n_Cond h2 {
+    font-size: 28px;
+    font-weight: 500;
+}
+.teRms_n_Cond h3 {
+    font-size: 22px;
+    font-weight: 500;
+}
+.teRms_n_Cond h4{
+	font-size: 18px;
+	font-weight: 500;
+}
+.teRms_n_Cond p{
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 26px;
+}
+.teRms_n_Cond ul{
+	padding-left: 25px;
+  margin-bottom: 10px;
+}
+.teRms_n_Cond li{
+  font-size:14px;
+  padding-bottom: 0px;
+}
+ul.inner_Most_LI{
+  font-size: 14px;
+  font-weight: 300;
+  padding-left: 25px;
+}
+ul.inner_Most_LI li{
+  padding-bottom: 10px;
+  }
+
+.BlAnk_sPace{
+	margin-bottom: 10px;
+}
+
+@media(max-width: 767px){
+  .teRms_n_Cond h2 {
+    font-size: 24px;
+    font-weight: 500;
+}
+	.teRms_n_Cond h3 {
+    font-size: 20px;
+}
+.teRms_n_Cond h4{
+	font-size: 16px;
+	font-weight: 500;
+}
+}
